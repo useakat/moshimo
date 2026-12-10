@@ -116,8 +116,8 @@
 |---|---|---|
 | Livio ら（1989） | +60 keV なら影響は小さい。+277 keV で炭素が大きく減る | 約 +0.8%、約 +3.6% |
 | Oberhummer ら（2000） | ±100 keV | 約 ±1.3% |
-| Huang・Adams・Grohs（2019）太陽と同じ組成の星 | −150〜+250 keV | 約 −2%〜+3% |
-| 同 重い元素が少ない星 | −300〜+500 keV | 約 −4%〜+7% |
+| Huang・Adams・Grohs（2019）太陽と同じ組成の星 | −150〜+160 keV（炭素と酸素の両方ができる幅） | 約 −2%〜+2% |
+| 同 重い元素が少ない星 | −300〜+300 keV（同上。炭素だけなら +500 keV まで） | 約 −4%〜+4%（炭素だけなら +7%） |
 
 冒頭の「4%」は、いちばん下の行の下限です。
 いちばんゆるい条件でも、4% 下がれば足りなくなる、という意味です。
@@ -137,6 +137,7 @@ Huang らは、最新の星の計算プログラムで、太陽の 15〜40 倍�
 
 - 強い力で約 0.5%、電磁気の力で約 4%。この範囲の外では、星が作る炭素か酸素が 30〜1000 分の 1 に減る（Oberhummer ら 2000）。
 - ±100 keV のずれは、電磁気の強さなら約 ±2.5%、軽いクォークの質量なら 2〜3% の変化にあたる（Epelbaum ら 2013）。
+- Huang らの ±300 keV のずれは、電磁気の強さなら約 7.5% の変化にあたる（Lähde ら 2019）。
 
 数%という幅を、狭いと見るか広いと見るか。
 少なくとも、物理定数が今の値から少し動くだけで、星の中身が変わるのは確かです。
@@ -185,11 +186,13 @@ Adams らの計算は、星の中心の半分が炭素になったところで�
 ベリリウム 8 のエネルギーだけを、手で変えています。
 定数を動かしたとき、ほかの反応がどう変わるかは含まれていません。
 
-**どれだけ動かせば安定になるのかも、はっきりしません。**
-Adams らは、電磁気の強さで約 2.5%、または軽いクォークの質量で 2〜3% を目安に挙げています。
-一方、Epelbaum らの計算にある別の数値を使って筆者が見積もると、電磁気の強さで約 8% になりました。
-強い力なら、約 0.75% 強くなれば安定になる計算です（Uzan の総説の式から）。
-約 8% と約 0.75% は筆者の概算で、食い違いの理由は確かめられていません。
+**安定になるのは、電磁気を約 8% 弱くしたときです。**
+Epelbaum らの計算では、電磁気の強さを 1% 変えると、ベリリウム 8 とヘリウム 2 個のエネルギーの差が約 12 keV 動きます。
+差は 92 keV なので、約 8% 弱くすれば安定になる計算です。
+強い力なら、約 0.75% 強くなれば安定になります（Uzan の総説の式から）。
+約 8% と約 0.75% は、文献の数値を使った筆者の概算です。
+なお、Adams らは電磁気の強さで約 2.5% という目安を挙げています。
+この数字は、もとの Epelbaum らの論文では、ホイル状態の許容幅（±100 keV）に対する値です。
 
 **向きは片方だけです。**
 ベリリウム 8 が安定になるのは、電磁気の反発が弱まる側か、強い力が強まる側だと考えられます。
@@ -241,7 +244,7 @@ Adams らは、電磁気の強さで約 2.5%、または軽いクォークの質
 2. E. Epelbaum, H. Krebs, T. A. Lähde, D. Lee, U.-G. Meißner (2013) "Viability of carbon-based life as a function of the light quark mass", Phys. Rev. Lett. 110, 112502, arXiv:1212.4181（電磁気の強さとクォーク質量への換算）
 3. T. A. Lähde, U.-G. Meißner, E. Epelbaum (2019) "An update on fine-tunings in the triple-alpha process", arXiv:1906.00607
 4. U.-G. Meißner ほか "Fine-tunings in nucleosynthesis and the emergence of life: status and perspectives"（Huang・Adams・Grohs の結果の紹介）
-5. L. Huang, F. C. Adams, E. Grohs "Sensitivity of Carbon and Oxygen Yields to the Triple-Alpha Resonance in Massive Stars"（概要と、文献 4 での紹介を参照）
+5. L. Huang, F. C. Adams, E. Grohs (2019) "Sensitivity of Carbon and Oxygen Yields to the Triple-Alpha Resonance in Massive Stars", arXiv:1809.09168
 6. F. C. Adams, E. Grohs (2016) "Stellar Helium Burning in Other Universes: A solution to the triple alpha fine-tuning problem", arXiv:1608.04690（ベリリウム 8 が安定な宇宙の星）
 7. L. A. Barnes (2012) "The fine-tuning of the universe for intelligent life", arXiv:1112.4647（§4.7.2。ワインバーグ、スモーリンらの指摘の紹介）
 8. F. C. Adams (2008) "Stars in other universes: stellar structure with different fundamental constants", arXiv:0807.3697（ヘリウム燃焼の温度）
