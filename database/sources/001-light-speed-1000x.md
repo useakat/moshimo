@@ -72,6 +72,14 @@
 | 29 | Huang, Adams, Grohs (2019) "Sensitivity of Carbon and Oxygen Yields to the Triple-Alpha Resonance in Massive Stars", arXiv:1809.09168（掲載誌は未確認） | プレプリント（arXiv） | `arxiv.org/pdf/1809.09168`（追加後のノートブックのソース数は 31） |
 | 30 | Lähde, Meißner, Epelbaum (2019) "An update on fine-tunings in the triple-alpha process", arXiv:1906.00607（#18 の本文。#18 は要旨のみだった） | 査読付き | `arxiv.org/pdf/1906.00607`（追加後のノートブックのソース数は 32） |
 
+### 追加（2026-12-05）
+| # | 文献 | 種別 | ノートブック内のソース名 |
+|---|---|---|---|
+| 31 | Schlattl, Heger, Oberhummer, Rauscher, Csótó (2004) "Sensitivity of the C and O production on the 3α rate", Astrophys. Space Sci. 291, 27–56, arXiv:astro-ph/0307528 | 査読付き | `arxiv.org/pdf/astro-ph/0307528`（追加後のソース数 33） |
+| 32 | Oberhummer, Csótó, Schlattl (2000) "Stellar production rates of carbon and its abundance in the universe", Science 289, 88, arXiv:astro-ph/0007178 | 査読付き | `arxiv.org/pdf/astro-ph/0007178`（追加後のソース数 34） |
+
+書誌の確認（2026-12-10、ノートブック外。arXiv・Crossref のメタデータ）：#16 は Eur. Phys. J. A 61, 122（2025、arXiv:2503.15162）。Sandora 2016 は JCAP08(2016)048。Ahuja ら 2011 は doi:10.1103/PhysRevLett.106.018301。#19 は arXiv:2601.11180。
+
 ### 未収集（必要になったら追加）
 - 光の到達時間：太陽（NASA の距離から計算）、月・火星・アンドロメダは公的ページを追加する
 - GPS の相対論補正の数値（1 日あたり約 38 μs）：Ashby の Physics Today 2002、NIST などの代替出典を探す
